@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bhn5vbrhwfq6s"]
+
+[ext_resource type="Script" uid="uid://bnv7g4edkubtt" path="res://pantalla_carga/pantalla_carga.gd" id="1_jf8jd"]
+[ext_resource type="Script" uid="uid://c2k67r4enmnt1" path="res://pantalla_carga/spinner.gd" id="2_d4nfo"]
+
+[node name="PantallaCarga" type="Control" unique_id=638425701]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jf8jd")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1344169772]
+layout_mode = 0
+offset_right = 1158.0
+offset_bottom = 652.0
+color = Color(0, 0, 0, 1)
+
+[node name="Spinner" type="Control" parent="." unique_id=1219524308]
+anchors_preset = 0
+offset_left = 432.0
+offset_top = 127.0
+offset_right = 676.0
+offset_bottom = 287.0
+script = ExtResource("2_d4nfo")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1393443410]
+layout_mode = 0
+offset_left = 290.0
+offset_top = 96.0
+offset_right = 841.0
+offset_bottom = 457.0

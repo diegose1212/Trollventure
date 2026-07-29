@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://h57fj7flmofn"]
+
+[ext_resource type="Script" uid="uid://eq2mstnbkwhx" path="res://coleccionables/monedaz.gd" id="1_03jat"]
+[ext_resource type="Texture2D" uid="uid://b028wwrjqja5r" path="res://Assets/platformer_metroidvania asset pack v1.01/miscellaneous sprites/coin_anim_strip_6.png" id="1_vf6nx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03jat"]
+atlas = ExtResource("1_vf6nx")
+region = Rect2(24.308483, 0, 7.7281303, 8)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qvk0u"]
+radius = 4.1231055
+
+[node name="Node2D" type="Area2D" unique_id=597870322]
+collision_layer = 8
+collision_mask = 4
+script = ExtResource("1_03jat")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1755553460]
+scale = Vector2(1.1458334, 1.25)
+texture = SubResource("AtlasTexture_03jat")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=151024936]
+shape = SubResource("CircleShape2D_qvk0u")

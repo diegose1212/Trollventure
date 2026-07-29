@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cbjju1yge58f"
+path="res://.godot/imported/Cave 🕹️ - Video Game Theme Music.mp3-be064a5d038a0d6e103f3b3bce573990.mp3str"
+
+[deps]
+
+source_file="res://Musica/Cave 🕹️ - Video Game Theme Music.mp3"
+dest_files=["res://.godot/imported/Cave 🕹️ - Video Game Theme Music.mp3-be064a5d038a0d6e103f3b3bce573990.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

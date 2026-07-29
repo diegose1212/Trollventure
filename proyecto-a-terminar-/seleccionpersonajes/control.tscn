@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://v8xoj55m650x"]
+
+[ext_resource type="Texture2D" uid="uid://c0yxmbnmdxtgs" path="res://player/persinajeseleccion1.png" id="1_qbdy2"]
+[ext_resource type="Texture2D" uid="uid://c2b2k2o2xpxbu" path="res://player/seleccionpersonaje2.png" id="2_jy23u"]
+[ext_resource type="Texture2D" uid="uid://5r15krpk0lfa" path="res://player/selecionpersonaje3.png" id="3_qigyb"]
+
+[node name="Control" type="Control" unique_id=883759158]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 68.0
+offset_top = -5.0
+offset_right = 68.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1383450634]
+layout_mode = 0
+offset_left = -29.0
+offset_top = 377.0
+offset_right = 211.0
+offset_bottom = 617.0
+texture_normal = ExtResource("1_qbdy2")
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=370899603]
+layout_mode = 0
+offset_left = 379.0
+offset_top = 384.0
+offset_right = 619.0
+offset_bottom = 624.0
+texture_normal = ExtResource("2_jy23u")
+
+[node name="TextureButton3" type="TextureButton" parent="." unique_id=1737262339]
+layout_mode = 0
+offset_left = 778.0
+offset_top = 369.0
+offset_right = 1018.0
+offset_bottom = 609.0
+texture_normal = ExtResource("3_qigyb")

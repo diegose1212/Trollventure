@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://dendmkx3hxs1g"]
+
+[ext_resource type="Texture2D" uid="uid://dtqocqyo4kco5" path="res://Assets/Sprites [Enemies]/Bee/Bee.png" id="1_0dc0b"]
+[ext_resource type="Script" uid="uid://cye71gw468w21" path="res://Animaciones/abeja_2.gd" id="1_kb6wd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kb6wd"]
+atlas = ExtResource("1_0dc0b")
+region = Rect2(96, 120, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r0oqi"]
+atlas = ExtResource("1_0dc0b")
+region = Rect2(120, 120, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3tt6"]
+atlas = ExtResource("1_0dc0b")
+region = Rect2(144, 120, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k3ytl"]
+atlas = ExtResource("1_0dc0b")
+region = Rect2(168, 120, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qmsuh"]
+atlas = ExtResource("1_0dc0b")
+region = Rect2(96, 144, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yn3hx"]
+atlas = ExtResource("1_0dc0b")
+region = Rect2(120, 144, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3m53n"]
+atlas = ExtResource("1_0dc0b")
+region = Rect2(144, 144, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1nka4"]
+atlas = ExtResource("1_0dc0b")
+region = Rect2(168, 144, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3cin6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kb6wd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r0oqi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i3tt6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k3ytl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qmsuh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yn3hx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3m53n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1nka4")
+}],
+"loop": true,
+"name": &"Run",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kb6wd"]
+size = Vector2(10, 10)
+
+[node name="Abeja2" type="CharacterBody2D" unique_id=263267631 node_paths=PackedStringArray("animacion")]
+collision_layer = 2
+script = ExtResource("1_kb6wd")
+animacion = NodePath("AnimatedSprite2D")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1067220827]
+sprite_frames = SubResource("SpriteFrames_3cin6")
+animation = &"Run"
+autoplay = "Run"
+frame_progress = 0.08558042
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1979599091]
+shape = SubResource("RectangleShape2D_kb6wd")

@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://cnq3f053gjou"]
+
+[ext_resource type="Texture2D" uid="uid://cistkyfou0kom" path="res://Assets/Night sky 2/png/00_background w=x.png" id="1_elwpn"]
+[ext_resource type="Texture2D" uid="uid://d0vtcl4mtmaee" path="res://Assets/Night sky 2/png/01_moon w=x.png" id="2_c1bjl"]
+[ext_resource type="Texture2D" uid="uid://by00mj6itqrii" path="res://Assets/Night sky 2/png/02_clouds w=x.png" id="3_pos3o"]
+[ext_resource type="Texture2D" uid="uid://c5w1i6qbh0i0r" path="res://Assets/Night sky 2/png/03_clouds w=x.png" id="4_erxgk"]
+[ext_resource type="Texture2D" uid="uid://dlbyldxgyxs51" path="res://Assets/Night sky 2/png/04_clouds w=x.png" id="5_h3vsq"]
+
+[node name="Background level 4" type="Node2D" unique_id=1529259853]
+position = Vector2(-329, -621)
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1862918480]
+
+[node name="Layer 0 - Sky gradient" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1746013812]
+position = Vector2(-329, -621)
+motion_mirroring = Vector2(1280, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Layer 0 - Sky gradient" unique_id=1963272981]
+texture = ExtResource("1_elwpn")
+centered = false
+
+[node name="Layer 1 - Moon" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1366446982]
+position = Vector2(-329, -621)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Layer 1 - Moon" unique_id=1902513229]
+position = Vector2(143, 1)
+texture = ExtResource("2_c1bjl")
+centered = false
+
+[node name="Layer 2 -Distant clouds" type="ParallaxLayer" parent="ParallaxBackground" unique_id=2145733467]
+position = Vector2(-329, -621)
+motion_mirroring = Vector2(1280, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Layer 2 -Distant clouds" unique_id=346374833]
+texture = ExtResource("3_pos3o")
+centered = false
+
+[node name="Layer 3 - Medium clouds" type="ParallaxLayer" parent="ParallaxBackground" unique_id=114324757]
+position = Vector2(-329, -621)
+motion_mirroring = Vector2(1280, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Layer 3 - Medium clouds" unique_id=1229352784]
+texture = ExtResource("4_erxgk")
+centered = false
+
+[node name="Parallax2D" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1128662671]
+position = Vector2(-329, -621)
+motion_scale = Vector2(2, 2)
+motion_mirroring = Vector2(1280, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Parallax2D" unique_id=1493953137]
+z_index = 3
+texture = ExtResource("5_h3vsq")
+centered = false
+offset = Vector2(3.5, 0)

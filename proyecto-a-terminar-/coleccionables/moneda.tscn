@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cqqha657ykyi7"]
+
+[ext_resource type="Texture2D" uid="uid://b028wwrjqja5r" path="res://Assets/platformer_metroidvania asset pack v1.01/miscellaneous sprites/coin_anim_strip_6.png" id="2_7m0i3"]
+
+[sub_resource type="GDScript" id="GDScript_umuli"]
+script/source = "extends Node2D
+var body_entered
+
+func _ready():
+	body_entered.connect(_on_body_entered)
+
+func _on_body_entered(body):
+	if body.is_in_group(\"player\"):
+		queue_free()
+"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ljvi"]
+atlas = ExtResource("2_7m0i3")
+region = Rect2(24.084118, 0, 8.432148, 8.135918)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_n4mdk"]
+radius = 8.0
+
+[node name="moneda" type="Node2D" unique_id=919332523]
+script = SubResource("GDScript_umuli")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=570049860]
+position = Vector2(-1.9073486e-06, 0)
+scale = Vector2(1.75, 2)
+texture = SubResource("AtlasTexture_3ljvi")
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=628875445]
+position = Vector2(1.0899136e-06, 0)
+scale = Vector2(0.5714286, 0.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=290012551]
+shape = SubResource("CircleShape2D_n4mdk")

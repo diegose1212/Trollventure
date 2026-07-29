@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://0612ykmsqkat"]
+
+[ext_resource type="Script" uid="uid://brs31ja2aauhf" path="res://Animaciones/player.gd" id="1_a2fvk"]
+[ext_resource type="Material" uid="uid://n6qim3po60cy" path="res://player/Meterial_personaje_rojo.tres" id="2_ourxp"]
+[ext_resource type="SpriteFrames" uid="uid://ig4vktlmwupy" path="res://seleccionpersonajes/personaje1.tres" id="2_v17sf"]
+[ext_resource type="SpriteFrames" uid="uid://bh16bh8lw28ho" path="res://seleccionpersonajes/personaje2.tres" id="3_3g84j"]
+[ext_resource type="SpriteFrames" uid="uid://bo87pby6unujf" path="res://seleccionpersonajes/personaje3.tres" id="3_ourxp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c8p3q"]
+size = Vector2(9, 13)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_53grt"]
+size = Vector2(9, 13)
+
+[node name="player" type="CharacterBody2D" unique_id=920026310 node_paths=PackedStringArray("area_2d") groups=["player"]]
+collision_layer = 4
+script = ExtResource("1_a2fvk")
+apariencias = Array[SpriteFrames]([ExtResource("2_v17sf"), ExtResource("3_3g84j"), ExtResource("3_ourxp")])
+area_2d = NodePath("Area2D")
+material_personajerojo = ExtResource("2_ourxp")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=982062422]
+position = Vector2(-5.9604645e-08, 0.99999976)
+scale = Vector2(0.024, 0.024)
+sprite_frames = ExtResource("3_ourxp")
+animation = &"walk"
+autoplay = "Idle"
+frame = 16
+frame_progress = 0.76375175
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1679051398]
+position = Vector2(-0.5, 1.5)
+shape = SubResource("RectangleShape2D_c8p3q")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1161228788]
+zoom = Vector2(3.5, 3.5)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=468641905]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2082572209]
+position = Vector2(-0.5, 1.5)
+shape = SubResource("RectangleShape2D_53grt")
+
+[node name="Label" type="Label" parent="." unique_id=4099887]
+offset_left = -20.0
+offset_top = -91.0
+offset_right = 23.0
+offset_bottom = -68.0

@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://d2kdsuswyu0r7"]
+
+[ext_resource type="Texture2D" uid="uid://ob2nwcjlsnup" path="res://Assets/Animated Asset Pack by Duck Hue/png/flag-Sheet.png" id="1_wjmhl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_crhul"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(0, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbhgi"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(32, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8vksl"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(64, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n5ktv"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(96, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3pi1n"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(128, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1unyh"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(160, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hgswe"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(192, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mbyrf"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(224, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wyje5"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(256, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5kdmn"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(288, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3led"]
+atlas = ExtResource("1_wjmhl")
+region = Rect2(320, 0, 30, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w6f8y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_crhul")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pbhgi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8vksl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n5ktv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3pi1n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1unyh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hgswe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mbyrf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wyje5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5kdmn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3led")
+}],
+"loop": true,
+"name": &"Flag_air",
+"speed": 15.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=597501245]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=304455148]
+sprite_frames = SubResource("SpriteFrames_w6f8y")
+animation = &"Flag_air"
+autoplay = "Flag_air"
+frame_progress = 0.1826518

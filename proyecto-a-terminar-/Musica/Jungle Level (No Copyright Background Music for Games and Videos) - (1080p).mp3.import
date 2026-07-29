@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://buld6pwjdqgmw"
+path="res://.godot/imported/Jungle Level (No Copyright Background Music for Games and Videos) - (1080p).mp3-05dd7d5a91e07fe3fdedce46984fd053.mp3str"
+
+[deps]
+
+source_file="res://Musica/Jungle Level (No Copyright Background Music for Games and Videos) - (1080p).mp3"
+dest_files=["res://.godot/imported/Jungle Level (No Copyright Background Music for Games and Videos) - (1080p).mp3-05dd7d5a91e07fe3fdedce46984fd053.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

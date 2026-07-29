@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://dfq8gdhxhnqf6"]
+
+[ext_resource type="Script" uid="uid://citk2h0rw2rca" path="res://Animaciones/abeja.gd" id="1_h6ka7"]
+[ext_resource type="Texture2D" uid="uid://dtqocqyo4kco5" path="res://Assets/Sprites [Enemies]/Bee/Bee.png" id="2_esjw5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41ijs"]
+atlas = ExtResource("2_esjw5")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ns8rd"]
+atlas = ExtResource("2_esjw5")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rnrxs"]
+atlas = ExtResource("2_esjw5")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xmnec"]
+atlas = ExtResource("2_esjw5")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vh16w"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"Attack",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"Move",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41ijs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ns8rd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rnrxs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xmnec")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 15.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vh16w"]
+size = Vector2(10, 5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3cwp2"]
+size = Vector2(10, 5)
+
+[node name="Abeja" type="Node2D" unique_id=351615363]
+script = ExtResource("1_h6ka7")
+
+[node name="AnimatedSpriteBee1" type="AnimatedSprite2D" parent="." unique_id=1606274117]
+sprite_frames = SubResource("SpriteFrames_vh16w")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=995806395]
+
+[node name="Top Bee" type="CollisionShape2D" parent="Area2D" unique_id=1874853012]
+position = Vector2(0, -2.5)
+shape = SubResource("RectangleShape2D_vh16w")
+
+[node name="Area2D2" type="Area2D" parent="." unique_id=1740216483]
+
+[node name="Bottom bee" type="CollisionShape2D" parent="Area2D2" unique_id=1462575549]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_3cwp2")

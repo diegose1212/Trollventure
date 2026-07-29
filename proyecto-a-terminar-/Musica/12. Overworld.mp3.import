@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://biwn1drhmy5hf"
+path="res://.godot/imported/12. Overworld.mp3-5a8978ec440932e666526e0f514e135b.mp3str"
+
+[deps]
+
+source_file="res://Musica/12. Overworld.mp3"
+dest_files=["res://.godot/imported/12. Overworld.mp3-5a8978ec440932e666526e0f514e135b.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

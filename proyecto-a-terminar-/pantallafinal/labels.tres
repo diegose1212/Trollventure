@@ -1,0 +1,9 @@
+[gd_resource type="Theme" format=3 uid="uid://0hon01ewhv5q"]
+
+[ext_resource type="FontFile" uid="uid://dr8tkf88flphg" path="res://seleccionpersonajes/PlaywriteNZ-VariableFont_wght.ttf" id="1_i4pv7"]
+
+[resource]
+Label/colors/font_color = Color(0.007843138, 0.003921569, 0.003921569, 1)
+Label/colors/font_shadow_color = Color(1, 1, 1, 1)
+Label/font_sizes/font_size = 22
+Label/fonts/font = ExtResource("1_i4pv7")

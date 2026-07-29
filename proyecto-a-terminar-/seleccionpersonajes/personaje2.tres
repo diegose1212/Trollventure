@@ -1,0 +1,260 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bh16bh8lw28ho"]
+
+[ext_resource type="Texture2D" uid="uid://bm8t1ujijvu0d" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_000.png" id="1_yfivp"]
+[ext_resource type="Texture2D" uid="uid://808j2qyl803v" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_001.png" id="2_mj86x"]
+[ext_resource type="Texture2D" uid="uid://v1egrvkd1a2p" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_002.png" id="3_84iew"]
+[ext_resource type="Texture2D" uid="uid://8bl3163htsny" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_003.png" id="4_anknc"]
+[ext_resource type="Texture2D" uid="uid://bxao2dm4jawqo" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_004.png" id="5_it4ee"]
+[ext_resource type="Texture2D" uid="uid://dcv0cv80gj62a" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_005.png" id="6_deja6"]
+[ext_resource type="Texture2D" uid="uid://b1bhf5srvu78b" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_006.png" id="7_1dl4b"]
+[ext_resource type="Texture2D" uid="uid://cymnatkhplrsy" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_007.png" id="8_xr6q3"]
+[ext_resource type="Texture2D" uid="uid://b6wpkj48k3rtf" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_008.png" id="9_128ar"]
+[ext_resource type="Texture2D" uid="uid://dabua2jssma18" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_009.png" id="10_0ts8a"]
+[ext_resource type="Texture2D" uid="uid://be2uckh83acif" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_010.png" id="11_htyqq"]
+[ext_resource type="Texture2D" uid="uid://bddui1kkvn401" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_011.png" id="12_hafsj"]
+[ext_resource type="Texture2D" uid="uid://bv8csmgvekh7u" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_012.png" id="13_1pia2"]
+[ext_resource type="Texture2D" uid="uid://bq5h23kfyxxfa" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_013.png" id="14_fxyfo"]
+[ext_resource type="Texture2D" uid="uid://cy6b1db0wew0o" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_014.png" id="15_nir5s"]
+[ext_resource type="Texture2D" uid="uid://c0unqkc7x56j7" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_015.png" id="16_jg84l"]
+[ext_resource type="Texture2D" uid="uid://dqnqx0gkw3j6k" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_016.png" id="17_jlxqd"]
+[ext_resource type="Texture2D" uid="uid://eqmo245ao5ay" path="res://player/personaje3/Idle/0_Dark_Oracle_Idle_017.png" id="18_whl4y"]
+[ext_resource type="Texture2D" uid="uid://d2afqe681u2hk" path="res://player/personaje3/Jump Start/0_Dark_Oracle_Jump Start_000.png" id="19_7pdyl"]
+[ext_resource type="Texture2D" uid="uid://cr7pnbq5m12oc" path="res://player/personaje3/Jump Start/0_Dark_Oracle_Jump Start_001.png" id="20_djcgm"]
+[ext_resource type="Texture2D" uid="uid://cc4i167n3waqk" path="res://player/personaje3/Jump Start/0_Dark_Oracle_Jump Start_002.png" id="21_kmiwb"]
+[ext_resource type="Texture2D" uid="uid://d2fks16gyipgo" path="res://player/personaje3/Jump Start/0_Dark_Oracle_Jump Start_003.png" id="22_jg5s7"]
+[ext_resource type="Texture2D" uid="uid://by7t22gfx2b2x" path="res://player/personaje3/Jump Start/0_Dark_Oracle_Jump Start_004.png" id="23_hw2g2"]
+[ext_resource type="Texture2D" uid="uid://do36x2fj5y2le" path="res://player/personaje3/Jump Start/0_Dark_Oracle_Jump Start_005.png" id="24_mjvxy"]
+[ext_resource type="Texture2D" uid="uid://cgv25mxowblho" path="res://player/personaje3/Jump Loop/0_Dark_Oracle_Jump Loop_000.png" id="25_iv6ci"]
+[ext_resource type="Texture2D" uid="uid://5y4piw12n4o0" path="res://player/personaje3/Jump Loop/0_Dark_Oracle_Jump Loop_001.png" id="26_6ae2l"]
+[ext_resource type="Texture2D" uid="uid://4778a67yqa33" path="res://player/personaje3/Jump Loop/0_Dark_Oracle_Jump Loop_002.png" id="27_23gcj"]
+[ext_resource type="Texture2D" uid="uid://d0ryajs7cggxc" path="res://player/personaje3/Jump Loop/0_Dark_Oracle_Jump Loop_003.png" id="28_tvt8l"]
+[ext_resource type="Texture2D" uid="uid://e24qtkre21b7" path="res://player/personaje3/Jump Loop/0_Dark_Oracle_Jump Loop_004.png" id="29_elxcm"]
+[ext_resource type="Texture2D" uid="uid://jg78r61406dh" path="res://player/personaje3/Jump Loop/0_Dark_Oracle_Jump Loop_005.png" id="30_vtn2c"]
+[ext_resource type="Texture2D" uid="uid://ccwjtalig6ah2" path="res://player/personaje3/Falling Down/0_Dark_Oracle_Falling Down_000.png" id="31_128dp"]
+[ext_resource type="Texture2D" uid="uid://75ta5d8h2fhy" path="res://player/personaje3/Falling Down/0_Dark_Oracle_Falling Down_001.png" id="32_vgowf"]
+[ext_resource type="Texture2D" uid="uid://blmxvsgedm7io" path="res://player/personaje3/Falling Down/0_Dark_Oracle_Falling Down_002.png" id="33_nibbk"]
+[ext_resource type="Texture2D" uid="uid://cieaij3f7643x" path="res://player/personaje3/Falling Down/0_Dark_Oracle_Falling Down_003.png" id="34_q50t1"]
+[ext_resource type="Texture2D" uid="uid://btyt1l8yfxauv" path="res://player/personaje3/Falling Down/0_Dark_Oracle_Falling Down_004.png" id="35_ksyh4"]
+[ext_resource type="Texture2D" uid="uid://cinbo0hvv1bd7" path="res://player/personaje3/Falling Down/0_Dark_Oracle_Falling Down_005.png" id="36_q8u45"]
+[ext_resource type="Texture2D" uid="uid://bd7x4wevf4t3f" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_000.png" id="37_3c6ny"]
+[ext_resource type="Texture2D" uid="uid://v36hndidssra" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_001.png" id="38_ynxf1"]
+[ext_resource type="Texture2D" uid="uid://ihsq0q0jnoc7" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_002.png" id="39_j0rjd"]
+[ext_resource type="Texture2D" uid="uid://cj2us50hvq3np" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_003.png" id="40_tljft"]
+[ext_resource type="Texture2D" uid="uid://bf1cceitcoff4" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_004.png" id="41_c58wc"]
+[ext_resource type="Texture2D" uid="uid://coyydi7x0aj2w" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_005.png" id="42_42nya"]
+[ext_resource type="Texture2D" uid="uid://d3xsgep0rogyt" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_006.png" id="43_1ppbj"]
+[ext_resource type="Texture2D" uid="uid://bectr211lssw" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_007.png" id="44_6ko81"]
+[ext_resource type="Texture2D" uid="uid://cl6km4jojaita" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_008.png" id="45_j3wfm"]
+[ext_resource type="Texture2D" uid="uid://chw0vhhg24yug" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_009.png" id="46_6lv7n"]
+[ext_resource type="Texture2D" uid="uid://c083i6b314o3i" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_010.png" id="47_pycnm"]
+[ext_resource type="Texture2D" uid="uid://di2snysof8vvn" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_011.png" id="48_ib1jo"]
+[ext_resource type="Texture2D" uid="uid://bvfagwa4r3f5v" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_012.png" id="49_mdk81"]
+[ext_resource type="Texture2D" uid="uid://bxtijqc67xtxb" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_013.png" id="50_ovs1p"]
+[ext_resource type="Texture2D" uid="uid://bd5fk8g3q67lr" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_014.png" id="51_au7gd"]
+[ext_resource type="Texture2D" uid="uid://bvo3gbus73bq4" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_015.png" id="52_d7knv"]
+[ext_resource type="Texture2D" uid="uid://dodi3tk666omg" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_016.png" id="53_m0gqr"]
+[ext_resource type="Texture2D" uid="uid://b25sbi5b66pk4" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_017.png" id="54_slfr4"]
+[ext_resource type="Texture2D" uid="uid://cajyyv6g27cwi" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_018.png" id="55_cx454"]
+[ext_resource type="Texture2D" uid="uid://610etopyylgo" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_019.png" id="56_tp8hc"]
+[ext_resource type="Texture2D" uid="uid://n3uy0r0cooht" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_020.png" id="57_bpuht"]
+[ext_resource type="Texture2D" uid="uid://bmgn4mehsx0u" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_021.png" id="58_t8vc0"]
+[ext_resource type="Texture2D" uid="uid://b5qcwf0pdlwhj" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_022.png" id="59_a6hcy"]
+[ext_resource type="Texture2D" uid="uid://co8m65krbsnsu" path="res://player/personaje3/Walking/0_Dark_Oracle_Walking_023.png" id="60_yy601"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_yfivp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_mj86x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_84iew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_anknc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_it4ee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_deja6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1dl4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xr6q3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_128ar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_0ts8a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_htyqq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_hafsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_1pia2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_fxyfo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_nir5s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_jg84l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_jlxqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_whl4y")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_7pdyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_djcgm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_kmiwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_jg5s7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_hw2g2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_mjvxy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_iv6ci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_6ae2l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_23gcj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_tvt8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_elxcm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_vtn2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_128dp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_vgowf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_nibbk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_q50t1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_ksyh4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_q8u45")
+}],
+"loop": true,
+"name": &"Jump ",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_3c6ny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_ynxf1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_j0rjd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_tljft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_c58wc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_42nya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_1ppbj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_6ko81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_j3wfm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_6lv7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_pycnm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_ib1jo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_mdk81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_ovs1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_au7gd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_d7knv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_m0gqr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_slfr4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_cx454")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_tp8hc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_bpuht")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_t8vc0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_a6hcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_yy601")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 30.0
+}]

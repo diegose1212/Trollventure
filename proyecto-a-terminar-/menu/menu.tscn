@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://do77haqurpsby"]
+
+[ext_resource type="Script" uid="uid://clr7wib4ipamj" path="res://play.gd" id="1_j0t7f"]
+[ext_resource type="Texture2D" uid="uid://bge4ypmpy4jsh" path="res://menu/jugar.png" id="1_pbjm4"]
+[ext_resource type="Script" uid="uid://baow1ece7pekt" path="res://menu/menu.gd" id="1_s4hbh"]
+[ext_resource type="Texture2D" uid="uid://djljjcqepjiql" path="res://menu/fondo.png" id="1_v6yed"]
+[ext_resource type="AudioStream" uid="uid://d0bc8yr0vt4fg" path="res://Musica/_8 Bit Epic GameBoy!_ Fantasy Adventure Chiptune Game Music by HeatleyBros - (1080p).mp3" id="2_043lm"]
+[ext_resource type="Script" uid="uid://m1osule7g31b" path="res://menu/quit.gd" id="3_6nwqt"]
+[ext_resource type="Texture2D" uid="uid://ce3ymfo254dnm" path="res://menu/nombre.png" id="4_bc54p"]
+[ext_resource type="Texture2D" uid="uid://bn0cpevrh5hj6" path="res://menu/salir.png" id="4_svuvw"]
+[ext_resource type="PackedScene" uid="uid://bggvujpgg2crc" path="res://seleccionpersonajes/seleccion_personaje.tscn" id="4_v6yed"]
+[ext_resource type="Texture2D" uid="uid://chw3o4ydtlrmt" path="res://menu/opciones.png" id="5_s4hbh"]
+[ext_resource type="PackedScene" uid="uid://diyx6dqtry2ss" path="res://menuopciones/menu_opciones.tscn" id="11_043lm"]
+
+[node name="MENU" type="Control" unique_id=1179804040]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s4hbh")
+musica_de_esta_escena = ExtResource("2_043lm")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1624870237]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_right = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_v6yed")
+expand_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1238011322]
+layout_mode = 0
+offset_left = 364.5
+offset_top = -5.0
+offset_right = 787.5
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=574673333]
+layout_mode = 0
+offset_left = 134.0
+offset_top = -16.0
+offset_right = 920.0
+offset_bottom = 253.0
+texture = ExtResource("4_bc54p")
+expand_mode = 1
+
+[node name="Play" type="TextureButton" parent="." unique_id=1197154991]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 232.0
+offset_right = 794.0
+offset_bottom = 472.0
+texture_normal = ExtResource("1_pbjm4")
+script = ExtResource("1_j0t7f")
+menu = ExtResource("4_v6yed")
+
+[node name="Options" type="TextureButton" parent="." unique_id=1585003667]
+layout_mode = 0
+offset_left = 732.0
+offset_top = 406.0
+offset_right = 1155.0
+offset_bottom = 646.0
+texture_normal = ExtResource("5_s4hbh")
+
+[node name="Quit" type="TextureButton" parent="." unique_id=1802272235]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 412.0
+offset_right = 427.0
+offset_bottom = 652.0
+texture_normal = ExtResource("4_svuvw")
+script = ExtResource("3_6nwqt")
+
+[node name="MenuOpciones" parent="." unique_id=208297571 instance=ExtResource("11_043lm")]
+visible = false
+layout_mode = 1
+
+[connection signal="pressed" from="Options" to="." method="_on_boton_opciones_pressed"]

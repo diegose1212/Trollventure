@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://bf8825eqv05hv"]
+
+[ext_resource type="Texture2D" uid="uid://debmgao7jwl2r" path="res://Assets/Monster_Creatures_Fantasy(Version 1.3)/Flying eye/Attack3.png" id="1_17c4q"]
+[ext_resource type="Script" uid="uid://bvq5pgg7oso4s" path="res://Animaciones/enemigos/bat.gd" id="1_ajyau"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goi2o"]
+atlas = ExtResource("1_17c4q")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ajyau"]
+atlas = ExtResource("1_17c4q")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sm81o"]
+atlas = ExtResource("1_17c4q")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rqo42"]
+atlas = ExtResource("1_17c4q")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0t3fw"]
+atlas = ExtResource("1_17c4q")
+region = Rect2(600, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_72dwu"]
+atlas = ExtResource("1_17c4q")
+region = Rect2(750, 0, 150, 150)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_86r0k"]
+animations = [{
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_goi2o")
+}, {
+"duration": 99.0,
+"texture": SubResource("AtlasTexture_ajyau")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sm81o")
+}],
+"loop": true,
+"name": &"esconderse",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rqo42")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0t3fw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_72dwu")
+}],
+"loop": true,
+"name": &"perseguir",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_57cqs"]
+radius = 11.045361
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hfep3"]
+size = Vector2(569.125, 272.8203)
+
+[node name="Node2D" type="CharacterBody2D" unique_id=443969132 groups=["enemigos"]]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_ajyau")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1001106275]
+sprite_frames = SubResource("SpriteFrames_86r0k")
+animation = &"esconderse"
+frame_progress = 0.5320485
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1102393907]
+position = Vector2(7, 4)
+shape = SubResource("CircleShape2D_57cqs")
+
+[node name="AreaDeteccion" type="Area2D" parent="." unique_id=1781097471]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDeteccion" unique_id=1478352538]
+position = Vector2(2, 1)
+shape = SubResource("RectangleShape2D_hfep3")

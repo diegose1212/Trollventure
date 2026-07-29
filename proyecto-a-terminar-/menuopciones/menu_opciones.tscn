@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://diyx6dqtry2ss"]
+
+[ext_resource type="Texture2D" uid="uid://djljjcqepjiql" path="res://menu/fondo.png" id="1_fa4k7"]
+[ext_resource type="Script" uid="uid://drhblo5k0vn7j" path="res://menuopciones/menu_opciones.gd" id="1_wwx6p"]
+[ext_resource type="Theme" uid="uid://d4mlpb1efb3qv" path="res://menuopciones/slider.tres" id="3_y0ghu"]
+[ext_resource type="Texture2D" uid="uid://1blvm6lao1n2" path="res://menu/volver (3).png" id="4_av2jy"]
+[ext_resource type="Texture2D" uid="uid://bbirv1g2edgfg" path="res://menuopciones/resetear (2).png" id="4_g6kv3"]
+[ext_resource type="Texture2D" uid="uid://dyay4jsfifen7" path="res://menuopciones/musica.png" id="6_xchf5"]
+[ext_resource type="Texture2D" uid="uid://c51sc3p5fojec" path="res://menuopciones/efectos.png" id="7_oiatm"]
+[ext_resource type="Texture2D" uid="uid://3tcap3uody0o" path="res://menuopciones/confirmaciob.png" id="8_ssi7q"]
+[ext_resource type="Texture2D" uid="uid://5n45rla5sw7" path="res://menuopciones/advertencia.png" id="9_yagfb"]
+[ext_resource type="Texture2D" uid="uid://bn0cpevrh5hj6" path="res://menu/salir.png" id="10_r1yiw"]
+
+[node name="MenuOpciones" type="Control" unique_id=208297571]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wwx6p")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=863672517]
+layout_mode = 0
+offset_right = 1143.0
+offset_bottom = 646.0
+texture = ExtResource("1_fa4k7")
+expand_mode = 1
+
+[node name="PanelOpciones" type="Panel" parent="." unique_id=1684045124]
+layout_mode = 0
+offset_right = 1147.0
+offset_bottom = 645.0
+
+[node name="SliderMusica" type="HSlider" parent="PanelOpciones" unique_id=287191457]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 253.0
+offset_right = 680.0
+offset_bottom = 346.0
+theme = ExtResource("3_y0ghu")
+
+[node name="SliderEfectos" type="HSlider" parent="PanelOpciones" unique_id=15395973]
+layout_mode = 0
+offset_left = 94.0
+offset_top = 444.0
+offset_right = 699.0
+offset_bottom = 620.0
+theme = ExtResource("3_y0ghu")
+
+[node name="BotonResetear" type="TextureButton" parent="PanelOpciones" unique_id=1903990684]
+layout_mode = 0
+offset_left = 782.0
+offset_top = 196.0
+offset_right = 1132.0
+offset_bottom = 394.0
+texture_normal = ExtResource("4_g6kv3")
+
+[node name="BotonVolver" type="TextureButton" parent="PanelOpciones" unique_id=1236852784]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("4_av2jy")
+
+[node name="TextureRect" type="TextureRect" parent="PanelOpciones" unique_id=742648378]
+layout_mode = 0
+offset_left = 139.0
+offset_top = 79.0
+offset_right = 676.0
+offset_bottom = 270.0
+texture = ExtResource("6_xchf5")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="PanelOpciones" unique_id=1120077500]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 309.0
+offset_right = 677.0
+offset_bottom = 500.0
+texture = ExtResource("7_oiatm")
+expand_mode = 1
+
+[node name="PanelConfirmacionReset" type="Panel" parent="." unique_id=209504435]
+layout_mode = 0
+offset_left = -18.0
+offset_top = 59.0
+offset_right = 1140.0
+offset_bottom = 615.0
+
+[node name="Label" type="TextureRect" parent="PanelConfirmacionReset" unique_id=2017383752]
+layout_mode = 0
+offset_left = 58.0
+offset_top = -42.0
+offset_right = 1048.0
+offset_bottom = 386.0
+texture = ExtResource("8_ssi7q")
+expand_mode = 1
+
+[node name="BotonConfirmar" type="TextureButton" parent="PanelConfirmacionReset" unique_id=1233371127]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 297.0
+offset_right = 451.0
+offset_bottom = 537.0
+texture_normal = ExtResource("9_yagfb")
+
+[node name="BotonCancelar" type="TextureButton" parent="PanelConfirmacionReset" unique_id=659675850]
+layout_mode = 0
+offset_left = 716.0
+offset_top = 301.0
+offset_right = 1139.0
+offset_bottom = 541.0
+texture_normal = ExtResource("10_r1yiw")

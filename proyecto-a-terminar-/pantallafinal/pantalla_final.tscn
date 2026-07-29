@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://du6gvausyrcyn"]
+
+[ext_resource type="Texture2D" uid="uid://djljjcqepjiql" path="res://menu/fondo.png" id="1_pxaca"]
+[ext_resource type="Script" uid="uid://ca56xh8o13d0h" path="res://pantallafinal/pantalla_final.gd" id="1_wqumf"]
+[ext_resource type="Texture2D" uid="uid://1blvm6lao1n2" path="res://menu/volver (3).png" id="2_wqumf"]
+[ext_resource type="Texture2D" uid="uid://3ms3pq6eu78y" path="res://pantallafinal/juegocomppletado.png" id="3_6wb4l"]
+[ext_resource type="Texture2D" uid="uid://cdrvoh8wdkuqc" path="res://seleccionpersonajes/marco (2).png" id="4_idnif"]
+[ext_resource type="Theme" uid="uid://0hon01ewhv5q" path="res://pantallafinal/labels.tres" id="5_43to1"]
+
+[node name="PantallaFinal" type="Control" unique_id=830388270]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wqumf")
+ruta_menu_principal = "res://menu/menu.tscn"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1530296095]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 13.0
+offset_right = 1154.0
+offset_bottom = 651.0
+texture = ExtResource("1_pxaca")
+expand_mode = 1
+
+[node name="LabelTitulo" type="TextureRect" parent="." unique_id=453697753]
+layout_mode = 0
+offset_left = 234.0
+offset_top = 14.0
+offset_right = 884.0
+offset_bottom = 251.0
+texture = ExtResource("3_6wb4l")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=2000080947]
+layout_mode = 0
+offset_left = 288.0
+offset_top = 232.0
+offset_right = 858.0
+offset_bottom = 637.0
+texture = ExtResource("4_idnif")
+expand_mode = 1
+
+[node name="LabelMonedas" type="Label" parent="." unique_id=1637483921]
+layout_mode = 0
+offset_left = 393.0
+offset_top = 301.0
+offset_right = 739.0
+offset_bottom = 343.0
+theme = ExtResource("5_43to1")
+text = "monedas recolectadas"
+horizontal_alignment = 1
+
+[node name="LabelMuertes" type="Label" parent="." unique_id=710252365]
+layout_mode = 0
+offset_left = 395.0
+offset_top = 351.0
+offset_right = 763.0
+offset_bottom = 404.0
+theme = ExtResource("5_43to1")
+horizontal_alignment = 1
+
+[node name="LabelTiempo" type="Label" parent="." unique_id=1236285847]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 411.0
+offset_right = 751.0
+offset_bottom = 463.0
+theme = ExtResource("5_43to1")
+horizontal_alignment = 1
+
+[node name="LabelScore" type="Label" parent="." unique_id=1766664528]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.017
+anchor_bottom = 0.018000001
+offset_left = 385.0
+offset_top = 465.0
+offset_right = 738.416
+offset_bottom = 504.336
+theme = ExtResource("5_43to1")
+horizontal_alignment = 1
+
+[node name="BotonMenuPrincipal" type="TextureButton" parent="." unique_id=1763648333]
+layout_mode = 0
+offset_left = 933.0
+offset_top = 530.0
+offset_right = 1132.0
+offset_bottom = 643.0
+texture_normal = ExtResource("2_wqumf")

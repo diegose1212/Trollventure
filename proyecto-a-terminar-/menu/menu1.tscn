@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c2gb2b5ywypik"]
+
+[ext_resource type="Script" uid="uid://rwvsyuibav3u" path="res://button.gd" id="1_4c5xe"]
+
+[node name="Control" type="Control" unique_id=215688699]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="." unique_id=880356242]
+layout_mode = 0
+offset_right = 233.0
+offset_bottom = 93.0
+text = "jugar"
+script = ExtResource("1_4c5xe")

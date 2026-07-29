@@ -1,0 +1,172 @@
+[gd_scene format=3 uid="uid://bggvujpgg2crc"]
+
+[ext_resource type="Script" uid="uid://d4eimq0ibrmo1" path="res://seleccionpersonajes/seleccion_personaje.gd" id="1_m3bwm"]
+[ext_resource type="SpriteFrames" uid="uid://ig4vktlmwupy" path="res://seleccionpersonajes/personaje1.tres" id="2_q37o8"]
+[ext_resource type="SpriteFrames" uid="uid://bh16bh8lw28ho" path="res://seleccionpersonajes/personaje2.tres" id="3_npyi8"]
+[ext_resource type="SpriteFrames" uid="uid://bo87pby6unujf" path="res://seleccionpersonajes/personaje3.tres" id="4_jd22u"]
+[ext_resource type="PackedScene" uid="uid://byqv0o4sp4h5f" path="res://menu niveles/menu_niveles.tscn" id="5_2rt51"]
+[ext_resource type="Texture2D" uid="uid://c0yxmbnmdxtgs" path="res://player/persinajeseleccion1.png" id="6_52wg6"]
+[ext_resource type="AudioStream" uid="uid://d0bc8yr0vt4fg" path="res://Musica/_8 Bit Epic GameBoy!_ Fantasy Adventure Chiptune Game Music by HeatleyBros - (1080p).mp3" id="6_jcy1h"]
+[ext_resource type="Texture2D" uid="uid://5r15krpk0lfa" path="res://player/selecionpersonaje3.png" id="7_2rt51"]
+[ext_resource type="Texture2D" uid="uid://djljjcqepjiql" path="res://menu/fondo.png" id="7_oba4o"]
+[ext_resource type="Texture2D" uid="uid://cdrvoh8wdkuqc" path="res://seleccionpersonajes/marco (2).png" id="8_2rt51"]
+[ext_resource type="Texture2D" uid="uid://bge4ypmpy4jsh" path="res://menu/jugar.png" id="8_52wg6"]
+[ext_resource type="Texture2D" uid="uid://c2b2k2o2xpxbu" path="res://player/seleccionpersonaje2.png" id="8_rrnn8"]
+[ext_resource type="FontFile" uid="uid://dr8tkf88flphg" path="res://seleccionpersonajes/PlaywriteNZ-VariableFont_wght.ttf" id="9_rrnn8"]
+[ext_resource type="Texture2D" uid="uid://1blvm6lao1n2" path="res://menu/volver (3).png" id="14_8iqp4"]
+[ext_resource type="Script" uid="uid://cp72d6s4ge0ym" path="res://seleccionpersonajes/texture_button.gd" id="14_rrnn8"]
+[ext_resource type="Texture2D" uid="uid://5n45rla5sw7" path="res://menuopciones/advertencia.png" id="16_jcy1h"]
+[ext_resource type="Texture2D" uid="uid://bn0cpevrh5hj6" path="res://menu/salir.png" id="17_isrcs"]
+
+[sub_resource type="Theme" id="Theme_8iqp4"]
+Label/colors/font_color = Color(1, 1, 1, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/colors/font_shadow_color = Color(0.011764706, 0.011764706, 0.011764706, 0.8980392)
+Label/font_sizes/font_size = 25
+Label/fonts/font = ExtResource("9_rrnn8")
+
+[sub_resource type="Theme" id="Theme_47lr1"]
+Label/colors/font_color = Color(1, 1, 1, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/colors/font_shadow_color = Color(0.0627451, 0.0627451, 0.0627451, 1)
+Label/font_sizes/font_size = 50
+Label/fonts/font = ExtResource("9_rrnn8")
+
+[node name="SeleccionPersonaje" type="Control" unique_id=1719710262]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m3bwm")
+apariencias = Array[SpriteFrames]([ExtResource("2_q37o8"), ExtResource("3_npyi8"), ExtResource("4_jd22u")])
+menu = ExtResource("5_2rt51")
+musica_de_esta_escena = ExtResource("6_jcy1h")
+costos_personajes = Array[int]([0, 15, 30])
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1485266402]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 1165.0
+offset_bottom = 656.0
+texture = ExtResource("7_oba4o")
+expand_mode = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1001931129]
+position = Vector2(392, 160)
+scale = Vector2(0.5, 0.5)
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1134182705]
+layout_mode = 0
+offset_left = 788.0
+offset_top = -7.0
+offset_right = 1177.0
+offset_bottom = 248.0
+texture = ExtResource("8_2rt51")
+expand_mode = 1
+
+[node name="Nombre" type="Label" parent="." unique_id=1879852617]
+layout_mode = 0
+offset_left = 905.0
+offset_top = 94.0
+offset_right = 1039.0
+offset_bottom = 144.0
+theme = SubResource("Theme_8iqp4")
+
+[node name="BotonComenzar" type="TextureButton" parent="." unique_id=592475635]
+layout_mode = 0
+offset_left = 735.0
+offset_top = 382.0
+offset_right = 1158.0
+offset_bottom = 622.0
+texture_normal = ExtResource("8_52wg6")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=370539113]
+layout_mode = 0
+offset_left = -8.0
+offset_top = 371.0
+offset_right = 720.0
+offset_bottom = 611.0
+
+[node name="Personaje1" type="TextureButton" parent="HBoxContainer" unique_id=1240338268]
+layout_mode = 2
+texture_normal = ExtResource("6_52wg6")
+
+[node name="Personaje2" type="TextureButton" parent="HBoxContainer" unique_id=340273240]
+layout_mode = 2
+texture_normal = ExtResource("7_2rt51")
+
+[node name="Personaje3" type="TextureButton" parent="HBoxContainer" unique_id=654277733]
+layout_mode = 2
+texture_normal = ExtResource("8_rrnn8")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=769975540]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 9.0
+offset_right = 215.0
+offset_bottom = 122.0
+texture_normal = ExtResource("14_8iqp4")
+script = ExtResource("14_rrnn8")
+ruta = "res://menu/menu.tscn"
+
+[node name="LabelMonedas" type="Label" parent="." unique_id=334383224]
+layout_mode = 0
+offset_left = 1030.0
+offset_top = 34.0
+offset_right = 1105.0
+offset_bottom = 75.0
+
+[node name="LabelMensaje" type="Label" parent="." unique_id=199731523]
+visible = false
+layout_mode = 0
+offset_left = 865.0
+offset_top = 157.0
+offset_right = 989.0
+offset_bottom = 201.0
+
+[node name="FondoConfirmacion" type="ColorRect" parent="." unique_id=332941360]
+visible = false
+layout_mode = 0
+offset_right = 1179.0
+offset_bottom = 651.0
+
+[node name="PanelConfirmacion" type="Panel" parent="." unique_id=400769941]
+visible = false
+layout_mode = 0
+offset_top = 3.0
+offset_right = 1161.0
+offset_bottom = 654.0
+
+[node name="LabelPregunta" type="Label" parent="PanelConfirmacion" unique_id=294860918]
+layout_mode = 0
+offset_left = 303.0
+offset_top = 109.0
+offset_right = 675.0
+offset_bottom = 298.0
+theme = SubResource("Theme_47lr1")
+text = "estas seguro"
+horizontal_alignment = 1
+
+[node name="BotonConfirmar" type="TextureButton" parent="PanelConfirmacion" unique_id=1391756532]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 368.0
+offset_right = 467.0
+offset_bottom = 608.0
+texture_normal = ExtResource("16_jcy1h")
+
+[node name="BotonCancelar" type="TextureButton" parent="PanelConfirmacion" unique_id=1297210644]
+layout_mode = 0
+offset_left = 602.0
+offset_top = 380.0
+offset_right = 1025.0
+offset_bottom = 620.0
+texture_normal = ExtResource("17_isrcs")
+
+[connection signal="pressed" from="BotonComenzar" to="." method="_on_comenzar_pressed"]
+[connection signal="pressed" from="HBoxContainer/Personaje1" to="." method="_on_personaje_1_pressed"]
+[connection signal="pressed" from="HBoxContainer/Personaje2" to="." method="_on_personaje_2_pressed"]
+[connection signal="pressed" from="HBoxContainer/Personaje3" to="." method="_on_personaje_3_pressed"]

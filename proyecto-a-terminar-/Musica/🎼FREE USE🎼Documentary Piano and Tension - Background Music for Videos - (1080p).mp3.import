@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b66ddqvcnjpk6"
+path="res://.godot/imported/🎼FREE USE🎼Documentary Piano and Tension - Background Music for Videos - (1080p).mp3-e467f9d7d811257d6c316e52f81e53f8.mp3str"
+
+[deps]
+
+source_file="res://Musica/🎼FREE USE🎼Documentary Piano and Tension - Background Music for Videos - (1080p).mp3"
+dest_files=["res://.godot/imported/🎼FREE USE🎼Documentary Piano and Tension - Background Music for Videos - (1080p).mp3-e467f9d7d811257d6c316e52f81e53f8.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,215 @@
+[gd_scene format=3 uid="uid://byqv0o4sp4h5f"]
+
+[ext_resource type="Script" uid="uid://cmdjowllvappk" path="res://menu_niveles.gd" id="1_kt1kd"]
+[ext_resource type="AudioStream" uid="uid://d0bc8yr0vt4fg" path="res://Musica/_8 Bit Epic GameBoy!_ Fantasy Adventure Chiptune Game Music by HeatleyBros - (1080p).mp3" id="2_7ljyo"]
+[ext_resource type="Texture2D" uid="uid://djljjcqepjiql" path="res://menu/fondo.png" id="2_33ktl"]
+[ext_resource type="Texture2D" uid="uid://cdrvoh8wdkuqc" path="res://seleccionpersonajes/marco (2).png" id="2_vhr4x"]
+[ext_resource type="FontFile" uid="uid://dr8tkf88flphg" path="res://seleccionpersonajes/PlaywriteNZ-VariableFont_wght.ttf" id="3_hwtiq"]
+[ext_resource type="Texture2D" uid="uid://c5cvr1t7p55hy" path="res://menu niveles/menuniveles.png" id="3_r4d5j"]
+[ext_resource type="Texture2D" uid="uid://bn0cpevrh5hj6" path="res://menu/salir.png" id="4_r4d5j"]
+[ext_resource type="Script" uid="uid://ccwnxpr3chte3" path="res://boton_comenzar.gd" id="5_33ktl"]
+[ext_resource type="Texture2D" uid="uid://ck1vmdg40hyfm" path="res://menu niveles/nivel1 (2).png" id="7_33ktl"]
+[ext_resource type="Script" uid="uid://c2diqgyfo8uqv" path="res://menu niveles/texture_button.gd" id="8_y3sqx"]
+[ext_resource type="Texture2D" uid="uid://bye34q03uyylv" path="res://menu niveles/iconocandado.png" id="11_7ljyo"]
+[ext_resource type="Texture2D" uid="uid://bhds35o2g5ifn" path="res://menu niveles/nivel2 (4).png" id="11_ny8jt"]
+[ext_resource type="Texture2D" uid="uid://ds1v3ra466k4b" path="res://menu niveles/nivel3 (4).png" id="12_ryni0"]
+[ext_resource type="Texture2D" uid="uid://cqkw86jk2kc6y" path="res://menu niveles/nivel4 (2) (1).png" id="13_n1yse"]
+[ext_resource type="Texture2D" uid="uid://c4ptkdvt8gs1p" path="res://menu niveles/nivel5 (2).png" id="14_n1yse"]
+
+[sub_resource type="Theme" id="Theme_8iqp4"]
+Label/colors/font_color = Color(1, 1, 1, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/colors/font_shadow_color = Color(0.011764706, 0.011764706, 0.011764706, 0.8980392)
+Label/font_sizes/font_size = 25
+Label/fonts/font = ExtResource("3_hwtiq")
+
+[node name="MenuNiveles" type="Control" unique_id=1719710262]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kt1kd")
+musica_de_esta_escena = ExtResource("2_7ljyo")
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1990215210]
+layout_mode = 0
+offset_left = -176.0
+offset_top = -150.0
+offset_right = 1256.0
+offset_bottom = 842.0
+texture = ExtResource("2_33ktl")
+expand_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1485266402]
+layout_mode = 0
+offset_left = 13.0
+offset_top = -38.0
+offset_right = 1160.0
+offset_bottom = 747.0
+texture = ExtResource("2_vhr4x")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=626515937]
+layout_mode = 0
+offset_left = 674.0
+offset_top = 66.0
+offset_right = 991.0
+offset_bottom = 373.0
+texture = ExtResource("3_r4d5j")
+expand_mode = 1
+
+[node name="Nombre" type="Label" parent="." unique_id=1879852617]
+layout_mode = 0
+offset_left = 871.0
+offset_top = 60.0
+offset_right = 1005.0
+offset_bottom = 110.0
+theme = SubResource("Theme_8iqp4")
+
+[node name="BotonComenzar" type="TextureButton" parent="." unique_id=592475635]
+layout_mode = 0
+offset_left = 610.0
+offset_top = 383.0
+offset_right = 1033.0
+offset_bottom = 623.0
+texture_normal = ExtResource("4_r4d5j")
+script = ExtResource("5_33ktl")
+ruta = "res://seleccionpersonajes/seleccion_personaje.tscn"
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=2016669374]
+layout_mode = 0
+offset_left = 203.0
+offset_top = 68.0
+offset_right = 403.0
+offset_bottom = 268.0
+texture_normal = ExtResource("7_33ktl")
+script = ExtResource("8_y3sqx")
+ruta_nivel = "res://Proyecto juego mapa.tscn"
+
+[node name="IconoCandado" type="TextureRect" parent="TextureButton" unique_id=122959096]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -65.0
+offset_right = 75.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_7ljyo")
+expand_mode = 1
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=918192097]
+layout_mode = 0
+offset_left = 417.0
+offset_top = 70.0
+offset_right = 617.0
+offset_bottom = 270.0
+texture_normal = ExtResource("11_ny8jt")
+script = ExtResource("8_y3sqx")
+numero_nivel = 2
+ruta_nivel = "res://Nivel/Nivel2.tscn"
+
+[node name="IconoCandado" type="TextureRect" parent="TextureButton2" unique_id=1156220174]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -65.0
+offset_right = 75.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_7ljyo")
+expand_mode = 1
+
+[node name="TextureButton3" type="TextureButton" parent="." unique_id=592416490]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 242.0
+offset_right = 399.0
+offset_bottom = 445.0
+texture_normal = ExtResource("12_ryni0")
+script = ExtResource("8_y3sqx")
+numero_nivel = 3
+ruta_nivel = "res://Nivel/nivel_3.tscn"
+
+[node name="IconoCandado" type="TextureRect" parent="TextureButton3" unique_id=860484155]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -65.0
+offset_right = 75.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_7ljyo")
+expand_mode = 1
+
+[node name="TextureButton4" type="TextureButton" parent="." unique_id=740291345]
+layout_mode = 0
+offset_left = 413.0
+offset_top = 245.0
+offset_right = 613.0
+offset_bottom = 448.0
+texture_normal = ExtResource("13_n1yse")
+script = ExtResource("8_y3sqx")
+numero_nivel = 4
+ruta_nivel = "res://Nivel/nivel_4.tscn"
+
+[node name="IconoCandado" type="TextureRect" parent="TextureButton4" unique_id=1131445327]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -65.0
+offset_right = 75.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_7ljyo")
+expand_mode = 1
+
+[node name="TextureButton5" type="TextureButton" parent="." unique_id=612048093]
+layout_mode = 0
+offset_left = 305.0
+offset_top = 425.0
+offset_right = 505.0
+offset_bottom = 628.0
+texture_normal = ExtResource("14_n1yse")
+script = ExtResource("8_y3sqx")
+numero_nivel = 5
+ruta_nivel = "res://Nivel/nivel_5.tscn"
+
+[node name="IconoCandado" type="TextureRect" parent="TextureButton5" unique_id=1735440894]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -65.0
+offset_right = 75.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_7ljyo")
+expand_mode = 1
+
+[connection signal="pressed" from="BotonComenzar" to="." method="_on_comenzar_pressed"]
